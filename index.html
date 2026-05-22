@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dodge Motors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home">Dodge Motors</a>
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#hero">About</a>
+        <a href="#features">Features</a>
+        <a href="#categories">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section id="home" class="page-hero">
+      <div class="hero-card">
+        <span class="eyebrow">Premium American Performance</span>
+        <h1>Power. Style. Legacy.</h1>
+        <p>
+          Dodge is an iconic brand known for high-performance muscle cars, durable SUVs,
+          classic icons, and capable trucks. Discover the lineup engineered for drivers who
+          demand thrilling power and bold design.
+        </p>
+        <a class="btn" href="#categories">Explore Categories</a>
+      </div>
+      <div class="hero-image">
+        <img
+          src="https://static.vecteezy.com/system/resources/thumbnails/072/117/074/small/black-sports-car-with-red-stripes-in-dramatic-lighting-showcasing-power-and-elegance-photo.jpg"
+          alt="Dodge sports car"
+        />
+      </div>
+    </section>
+
+    <section id="hero" class="section">
+      <div class="section-card">
+        <h2>Built for the Road</h2>
+        <p>
+          Every Dodge vehicle is crafted to deliver excitement behind the wheel.
+          From aggressive styling to responsive performance, the experience is designed to
+          make every drive feel powerful and memorable.
+        </p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-grid">
+        <article class="feature-item">
+          <h3>Muscle and Precision</h3>
+          <p>High-output engines meet precise handling to create cars that are thrilling and confidence inspiring.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Comfort and Capability</h3>
+          <p>Spacious interiors and rugged engineering make SUVs and trucks equally suited for city life and weekend adventures.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Timeless Design</h3>
+          <p>Bold silhouettes, distinctive lighting, and premium finishes give each vehicle a strong, unmistakable presence.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="categories" class="section section--alt">
+      <h2>Categories Of Cars</h2>
+      <div class="card-grid">
+        <article class="category-card">
+          <img src="https://static.vecteezy.com/system/resources/thumbnails/072/117/074/small/black-sports-car-with-red-stripes-in-dramatic-lighting-showcasing-power-and-elegance-photo.jpg" alt="Muscle Cars" />
+          <h3>Muscle Cars</h3>
+          <p>Iconic power, aggressive stance, and performance engineered for the open road.</p>
+        </article>
+        <article class="category-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQN_8JbOWKIDRdN7yK3yd0iWaDmtjxy2YYfQ&s" alt="SUVs" />
+          <h3>SUVs</h3>
+          <p>Versatile capability with refined comfort for family drives and outdoor escapes.</p>
+        </article>
+        <article class="category-card">
+          <img src="https://stories.hemmings.com/wp-content/uploads/2024/06/origin-233.jpg" alt="Classic Cars" />
+          <h3>Classic Types</h3>
+          <p>Heritage-inspired styling and legendary craftsmanship preserved for enthusiasts.</p>
+        </article>
+        <article class="category-card">
+          <img src="https://w0.peakpx.com/wallpaper/151/177/HD-wallpaper-dodge-dodge-ram-1500-car-pickup.jpg" alt="Trucks" />
+          <h3>Trucks</h3>
+          <p>Rugged durability and towing strength built for hard work and heavy loads.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Copyright © 2026 Dodge Motors</p>
+    <a href="contact.html">Contact Us</a>
+  </footer>
+
+  <button class="toggle-button" onclick="toggleMode()">Toggle Theme</button>
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
